@@ -1,6 +1,6 @@
-Ifc2gltfCxConverter Testing License
+CxConverter Testing License
 
-Copyright (c) 2025 Creoox AG, https://creoox.com/
+Copyright (c) 2026 Creoox AG, https://creoox.com/
 
 Redistribution and use in binary form, without modification, are permitted provided that the following conditions are met:
 
@@ -8,20 +8,118 @@ Redistribution and use in binary form, without modification, are permitted provi
 
 2. Redistributions must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
 
-3. Neither the name of the Ifc2gltfCxConverter nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
+3. Neither the name of the CxConverter nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
 
 THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ---
-Ifc2gltfCxConverter utilizes the following components in executable form with MPL-2.0:
+📜 Licensing & Commercial Use
 
-web-ifc
-Copyright (c) 2020-2025 web-ifc contributors
-Link to source code: https://github.com/Creoox/engine_web-ifc
-Mozilla Public License, v. 2.0 [https://www.mozilla.org/en-US/MPL/2.0/]
-
-## 📜 Licensing & Commercial Use
-
-🪧 Need a commercial license? If your company requires cxConverter (Ifc2gltfCxConverter) under a different licensing model for proprietary or closed-source applications, we offer flexible commercial licensing options.
+🪧 Need a commercial license? If your company requires cxConverter (CxConverter) under a different licensing model for proprietary or closed-source applications, we offer flexible commercial licensing options.
 
 📩 Contact us at contact@creoox.com or visit xeokit.io for more information.
+
+---
+Third Party dependencies:
+
+CxConverter utilizes the following components in executable form with MPL-2.0:
+
+web-ifc (Creoox fork, modified)
+Copyright (c) 2020-2025 web-ifc contributors, modifications Copyright (c) Creoox AG
+Link to source code: https://github.com/Creoox/engine_web-ifc
+Source code of the version in CxConverter 5.11.16: https://github.com/Creoox/engine_web-ifc/tree/cb443af2e2ca18be0dfa64fc61b12cbafdd6b2d6
+Mozilla Public License, v. 2.0 [https://www.mozilla.org/en-US/MPL/2.0/]
+
+CDT 1.2.0+ (unmodified)
+Copyright (c) 2019 Leica Geosystems Technology AB, Copyright (c) The CDT Contributors
+Link to source code: https://github.com/artem-ogre/CDT/tree/4d0c9026b8ec846fe544897e7111f8f9080d5f8a
+Mozilla Public License, v. 2.0 [https://www.mozilla.org/en-US/MPL/2.0/]
+CDT contains predicates.h, Copyright (c) 2019, William C. Lenthe, BSD 3-Clause License [https://opensource.org/license/bsd-3-clause]
+
+CxConverter also contains the following components with MIT, ISC, BSD-3-Clause, Zlib, BSL-1.0 and Unlicense licenses.
+
+Boost.Nowide (standalone)
+Copyright (c) 2012 Artyom Beilis (Tonkikh), Copyright (c) 2019-2022 Alexander Grund
+Boost Software License 1.0 [https://www.boost.org/LICENSE_1_0.txt]
+
+Earcut.hpp 2.2.4
+Copyright (c) 2015, Mapbox
+ISC License [https://opensource.org/license/isc-license-txt]
+
+fast_float 5.2.0
+Copyright (c) 2021 The fast_float authors
+MIT License [http://www.opensource.org/licenses/mit-license.php], or Apache License 2.0, or Boost Software License 1.0
+
+{fmt} 11.1.3 (bundled with spdlog)
+Copyright (c) 2012 - present, Victor Zverovich
+MIT License [http://www.opensource.org/licenses/mit-license.php]
+
+GLM 1.0.3
+Copyright (c) 2005 - G-Truc Creation
+MIT License [http://www.opensource.org/licenses/mit-license.php]
+
+miniz 2.0.8 (embedded in Zippy)
+Copyright 2013-2014 RAD Game Tools and Valve Software, Copyright 2010-2014 Rich Geldreich and Tenacious Software LLC
+MIT License [http://www.opensource.org/licenses/mit-license.php]
+
+nlohmann/json 3.11.3
+Copyright (c) 2013-2023 Niels Lohmann
+MIT License [http://www.opensource.org/licenses/mit-license.php]
+
+RapidJSON 1.1.0
+Copyright (C) 2015 THL A29 Limited, a Tencent company, and Milo Yip
+MIT License [http://www.opensource.org/licenses/mit-license.php]
+
+spdlog 1.15.1
+Copyright (c) 2016 Gabi Melman
+MIT License [http://www.opensource.org/licenses/mit-license.php]
+
+stb_image 2.30, stb_image_write 1.16
+Copyright (c) 2017 Sean Barrett
+MIT License [http://www.opensource.org/licenses/mit-license.php], or Public Domain [https://unlicense.org]
+
+stduuid 1.2.3
+Copyright (c) 2017 Marius Bancila
+MIT License [http://www.opensource.org/licenses/mit-license.php]
+
+TinyGLTF 2.9
+Copyright (c) 2015 - Present Syoyo Fujita, Aurelien Chatelain and many contributors
+MIT License [http://www.opensource.org/licenses/mit-license.php]
+
+tinynurbs
+Copyright (c) 2017, Pradeep Kumar Jayaraman
+BSD 3-Clause License [https://opensource.org/license/bsd-3-clause]
+
+zlib 1.3.1
+Copyright (C) 1995-2024 Jean-loup Gailly and Mark Adler
+zlib License [https://opensource.org/license/zlib]
+
+Zippy
+Copyright (c) 2019 Kenneth Troldal Balslev
+MIT License [http://www.opensource.org/licenses/mit-license.php]
+
+The HTML viewer that CxConverter can write contains the following components:
+
+three.js r125
+Copyright (c) 2010-2021 three.js authors
+MIT License [http://www.opensource.org/licenses/mit-license.php]
+
+jQuery 3.7.1
+Copyright OpenJS Foundation and other contributors
+MIT License [http://www.opensource.org/licenses/mit-license.php]
+
+hummingbird-treeview (modified by Creoox)
+Copyright (c) 2017 hummingbird-dev
+MIT License [http://www.opensource.org/licenses/mit-license.php]
+
+The Linux executable cxconverter_static also contains the following components in executable form:
+
+GNU C Library (glibc) 2.39
+Copyright (C) Free Software Foundation, Inc. and others
+Link to source code: https://launchpad.net/ubuntu/+source/glibc (Ubuntu 24.04)
+GNU Lesser General Public License, v. 2.1 [https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html]
+
+GCC runtime libraries (libstdc++, libgcc) 13.3.0
+Copyright (C) Free Software Foundation, Inc.
+GNU General Public License, v. 3, with GCC Runtime Library Exception 3.1 [https://www.gnu.org/licenses/gcc-exception-3.1.html]
+---
